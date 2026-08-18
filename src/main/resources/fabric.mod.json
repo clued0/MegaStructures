@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "megastructures",
+  "version": "${version}",
+  "name": "Mega Structures",
+  "description": "Acht seltene, riesige Vanilla-basierte Erkundungsstrukturen für Minecraft.",
+  "authors": [
+    "clued0"
+  ],
+  "contact": {
+    "sources": "https://github.com/clued0/MegaStructures"
+  },
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.megastructures.MegaStructures"
+    ],
+    "client": [
+      "com.megastructures.client.MegaStructuresClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
+
